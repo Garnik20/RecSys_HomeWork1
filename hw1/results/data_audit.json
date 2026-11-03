@@ -1,0 +1,28 @@
+{
+  "source": "https://nijianmo.github.io/amazon/index.html",
+  "download": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/categoryFilesSmall/Digital_Music_5.json.gz",
+  "sha256": "703f60f74bf1967a75cbb3033532172eeb21139d4df04ec5fe44a7eb8d7fde58",
+  "raw_interactions": 169781,
+  "raw_users": 16566,
+  "raw_items": 11797,
+  "missing": {
+    "user": 0,
+    "item": 0,
+    "rating": 0,
+    "timestamp": 0
+  },
+  "invalid_or_missing_rows": 0,
+  "removed_repeated_pairs": 24489,
+  "deduplicated_interactions": 145292,
+  "selected_interactions": 104148,
+  "selected_users": 16397,
+  "selected_items": 5500,
+  "train_users": 14022,
+  "train_cutoff_utc": "2015-12-29 00:00:00+00:00",
+  "test_cutoff_utc": "2016-09-28 00:00:00+00:00",
+  "train_rows": 80015,
+  "validation_rows": 11951,
+  "test_rows": 12182,
+  "validation_cold_user_rows": 6195,
+  "test_cold_user_rows": 7223
+}

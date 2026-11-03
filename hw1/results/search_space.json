@@ -1,0 +1,76 @@
+{
+  "ItemKNN": [
+    {
+      "k": 50,
+      "shrinkage": 10.0
+    },
+    {
+      "k": 150,
+      "shrinkage": 10.0
+    }
+  ],
+  "iALS": [
+    {
+      "factors": 24,
+      "alpha": 10.0,
+      "epochs": 8,
+      "seed": 42,
+      "regularization": 0.3
+    },
+    {
+      "factors": 24,
+      "alpha": 10.0,
+      "epochs": 8,
+      "seed": 42,
+      "regularization": 3.0
+    }
+  ],
+  "EASE": [
+    {
+      "regularization": 50.0
+    },
+    {
+      "regularization": 300.0
+    }
+  ],
+  "FM": [
+    {
+      "factors": 16,
+      "learning_rate": 0.003,
+      "regularization": 1e-05,
+      "epochs": 8,
+      "metadata": true,
+      "seed": 42
+    },
+    {
+      "factors": 16,
+      "learning_rate": 0.01,
+      "regularization": 1e-05,
+      "epochs": 8,
+      "metadata": true,
+      "seed": 42
+    }
+  ],
+  "Custom iALS": [
+    {
+      "factors": 24,
+      "alpha": 10.0,
+      "epochs": 8,
+      "seed": 42,
+      "regularization": 3.0,
+      "half_life_days": 180.0,
+      "tau": 1.0,
+      "prior_strength": 10.0
+    },
+    {
+      "factors": 24,
+      "alpha": 10.0,
+      "epochs": 8,
+      "seed": 42,
+      "regularization": 3.0,
+      "half_life_days": 730.0,
+      "tau": 1.0,
+      "prior_strength": 10.0
+    }
+  ]
+}

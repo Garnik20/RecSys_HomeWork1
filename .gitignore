@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+data/
+*.gz
+*.parquet
+*.npz
+*.npy
+*.pkl
+*.pt
+*.zip
+.DS_Store
