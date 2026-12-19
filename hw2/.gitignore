@@ -1,0 +1,27 @@
+# Исходные данные, кэши, результаты с ID и модели
+data/
+outputs/
+zen_dataset/
+*.gz
+*.zip
+*.csv
+*.parquet
+*.npy
+*.npz
+*.pt
+*.onnx
+*.joblib
+*.pkl
+*.cbm
+*.part
+*.tmp
+catboost_info/
+.cache/
+.venv*/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+demo_run.ipynb
+*.py[cod]
+.DS_Store
